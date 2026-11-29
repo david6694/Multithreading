@@ -1,0 +1,9 @@
+# Build artifacts
+*.o
+coders/Multithreading
+
+# OS / WSL / Editor files
+*:Zone.Identifier
+.DS_Store
+*.swp
+*~
